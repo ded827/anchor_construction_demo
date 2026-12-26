@@ -1,0 +1,124 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SiteLedger | Summerland Farms</title>
+<style>
+*{box-sizing:border-box}body{--paper:#f1eee5;--card:white;--ink:#101820;--muted:#536270;--border:#d4cdbd;--line:#0d1b2a08;--good:#08723d;--bad:#ae2819;--wash:#fff4cf;--amber:#885100;--gold:#ffc72c;margin:0;font:16px/1.45 Arial,sans-serif;color:var(--ink);background:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px),var(--paper);background-size:36px 36px}
+body.dark{--paper:#08121e;--card:#15293b;--ink:white;--muted:#b6cada;--border:#415567;--good:#6be6af;--bad:#ff9a88;--wash:#433616;--amber:#ffd568}
+header,nav,aside{background:#0d1b2a;color:white}header:before{content:"";display:block;height:7px;background:repeating-linear-gradient(-45deg,var(--gold) 0 16px,transparent 16px 32px)}
+.wrap,nav{padding:0 24px;max-width:1580px;margin:auto}.flex,.row,nav,button{display:flex;align-items:center;gap:12px}.row{justify-content:space-between}.top{min-height:73px;padding-block:10px;flex-wrap:wrap}.logo{display:grid;place-items:center;color:#0d1b2a;background:var(--gold);font:bold 32px Arial;width:46px;height:46px;border-radius:12px}.brand{font:bold 24px Arial;letter-spacing:-.8px}
+small,.tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px}header small,aside p{color:#b5c3cf}button,input,textarea{font:inherit;color:inherit;border:2px solid var(--border);border-radius:13px;min-width:0;background:var(--card);padding:12px 15px;font-weight:700;min-height:54px}button{cursor:pointer;justify-content:center;touch-action:manipulation}button:hover{border-color:#e4aa00}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus,textarea:focus{outline:3px solid #367afa}
+header button{background:#192939;border:1px solid #71808b;font-size:14px;min-height:46px}header button:last-child{color:var(--gold);border-color:var(--gold)}
+.project{padding-block:12px;background:#152c40;font-size:18px;font-weight:bold;border-block:1px solid #395068}.project small{color:var(--gold);border:1px solid #93762d;padding:3px 7px;border-radius:6px}.pill{border-radius:30px;background:white;color:#0d1b2a;font-size:11px;letter-spacing:1px;padding:3px 10px}
+nav{gap:0;padding-inline:16px}nav button{flex:1;border:0;border-radius:0;border-right:1px solid #344050;background:#091521;color:#d7e0e7;min-height:59px;font-size:15px}svg{height:21px;width:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.active,.gold{background:var(--gold);color:#0d1b2a;border-color:var(--gold)}.badge{border-radius:18px;background:#b42318;color:white;padding:2px 8px}
+main{padding:25px 0 80px}h1,h2,h3,p{margin:0}h1{font-size:42px;letter-spacing:-1.6px;line-height:1.24}h2{font-size:21px;letter-spacing:-.4px}p,.hint{color:var(--muted);font-weight:600}p{margin-top:4px}small{color:var(--amber)}.tag{color:var(--amber)}.intro{align-items:end;margin-bottom:20px}.live{padding:10px 16px;font-size:13px;font-weight:bold;border:1px solid var(--border);background:var(--card);border-radius:36px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}.card,aside{border-radius:22px;padding:22px;box-shadow:0 2px 1px #10182014}.card{background:var(--card);border:1px solid var(--border);margin-bottom:22px}.num{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:#0d1b2a;color:var(--gold);font-weight:bold;font-size:14px;flex:none}.hint{font-size:14px}
+.grid,.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.space{margin-top:17px}.label,label{display:block;font-size:14px;font-weight:bold;margin-bottom:6px}input,textarea{width:100%;font-size:18px}textarea{height:100px;resize:vertical}.counter{display:flex;gap:6px;align-items:center}.counter button{background:var(--paper);font-size:24px;padding:4px;min-width:48px}.counter div{position:relative;flex:1;min-width:0}.counter input{padding-right:42px;appearance:textfield}.counter input::-webkit-inner-spin-button{display:none}.counter span{position:absolute;right:8px;top:17px;font-size:12px;font-weight:bold;color:var(--muted)}.chosen{background:#0d1b2a;border-color:var(--gold);color:white}.chosen svg{color:var(--gold)}
+.tile{display:block;text-align:left;padding:15px;font-size:17px}.tile b{float:right;background:var(--paper);padding:0 9px;border-radius:9px;font-size:21px}.tile p{font-size:14px;margin:8px 0}.picked,.notice{background:var(--wash);border-color:var(--gold)}.notice{border-left:4px solid var(--gold);padding:14px;margin:12px 0;border-radius:8px}
+aside{position:sticky;top:12px;border-top:6px solid var(--gold)}aside small{color:var(--gold)}aside h1{color:#75e4ad}aside .row{font-weight:bold;padding:4px 0}aside p,.tiny{font-size:13px}.tiny{color:#b6c6d4;padding-left:12px;border-left:2px solid #354656}hr{border:0;border-top:1px solid var(--border);margin:16px 0}aside hr{border-color:#394755}aside button{width:100%;min-height:60px;font-size:17px}aside .notice{background:#ffc72c19;color:#ffe493;padding:9px;font-size:13px}
+.loss{color:var(--bad)}.good{color:var(--good)}.stats{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.stats strong{display:block;font-size:22px}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{padding:16px 10px;text-align:right;border-bottom:1px solid var(--border)}th:first-child,td:first-child{text-align:left}th{font-size:12px;text-transform:uppercase;color:var(--muted)}.scroll{overflow:auto}progress{width:100%;accent-color:#128358;height:22px}.tools{flex-wrap:wrap}.toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#0d1b2a;color:white;padding:12px 20px;border-radius:15px;z-index:5}.toast:empty{display:none}.toast button{display:inline;background:none;color:#ffc72c;margin-left:10px;min-height:40px}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr) 285px;gap:14px}.four{grid-template-columns:repeat(2,1fr)}.card,aside{padding:16px}.counter button{min-width:39px}.wrap{padding-inline:14px}.counter input{padding-left:6px}}
+@media(max-width:915px){.layout{display:block}aside{position:static}.live{display:none}.top .flex{gap:6px}header button{padding:8px}.intro{display:block}h1{font-size:32px}.project{font-size:15px}nav{padding:0}nav button{font-size:13px;flex-direction:column;gap:3px;padding:9px 2px}.row{flex-wrap:wrap}.stats strong{font-size:18px}}
+@media(max-width:600px){.grid,.metrics{grid-template-columns:1fr}.wrap{padding-inline:10px}.card{border-radius:16px}.project .pill{display:none}.project .flex{gap:6px}.four button{font-size:14px}.top button{font-size:12px}.toast{width:94%}.counter button{min-width:52px}}
+aside button:disabled{background:#25384b;color:#abbdcd;border-color:#3a5067;opacity:1}.dark input{color-scheme:dark}.logo svg{width:30px;height:30px;stroke-width:3}nav button:hover{box-shadow:inset 0 -3px var(--gold)}</style>
+<header><div class="wrap row top"><div class=flex><div class=logo><svg viewBox="0 0 24 24"><path d="M3 5H21M3 12H15M3 19H19"/></svg></div><div><div class=brand>SiteLedger</div><small>Daily reports + job costing</small></div></div><div class="flex tools"><button onclick="theme()" id=theme>Dark mode</button><button onclick="reset(false)">Start with no reports</button><button onclick="reset(true)">↺ &nbsp; Reset demo data</button></div></div>
+<div class=project><div class="wrap flex"><small>Project</small>Summerland Farms - Phase 1 (Demo) <span class=pill>DEMO</span></div></div><nav></nav></header>
+<div class=wrap><main>Loading the C costing engine…</main></div><div class=toast role=status></div>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),key='siteledger-c-1',names=['18" RCP, Class 3','24" RCP, Class 3','Weir inlet','Drainage junction box','8" C900 water line','Water service'],units=['LF','LF','EACH','EACH','LF','EACH'],weather=['Sunny','Cloudy','Rain','Storms'],fields=['Installed qty','Material qty','Operator','Laborer','Excavator run','Excavator idle','Dozer run','Dozer idle'],tabs=['Daily Report','Job Cost','Report History','Alerts']
+const paths=['M6 4H3V22H21V4H18 M8 2H16V6H8Z M8 11H16M8 16H14','M3 3V21H22 M8 16V11 M13 16V5 M18 16V8','M2 5H20M2 11H13M2 17H10 M21 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0M17 15V17L19 18','M3 18H21L19 14V9a7 7 0 0 0-14 0v5Z M10 21H14','M12 1V3M12 21V23M1 12H3M21 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0','M6 16a4 4 0 0 1 0-8 6 6 0 0 1 12 1 3.5 3.5 0 0 1 0 7Z']
+function icon(i){return '<svg viewBox="0 0 24 24"><path d="'+paths[Math.min(5,i)]+(i===6?'M7 19L6 22M12 19L11 22M17 19L16 22':i===7?'M13 12L10 18H14L11 23':'')+'"/></svg>'}
+const cash=c=>(c<0?'-':'')+'$'+(Math.abs(c)/100).toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2}),pct=x=>x.toFixed(1)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),dateNum=d=>Number(d.replaceAll('-','')),fmt=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',year:'numeric',month:'short',day:'numeric'})
+const samples=[
+{date:'2026-12-18',sky:1,rain:0,notes:'Lower water main and 14 service taps installed. Road crossing complete. Inspection passed.',time:'4:40 PM',lines:{4:[1200,1200,40,80,24,4],5:[14,14,8,16]},sample:true,mask:0},
+{date:'2026-12-19',sky:2,rain:.4,notes:'Weir inlet and junction box set. Saturated trench on 24-inch pipe. Excavator idle during pump setup.',time:'5:05 PM',lines:{1:[35,35,10,22,8,5],2:[1,1,6,12,5,2],3:[1,1,5,10,6,1]},sample:true,mask:0}]
+let c,reports=[],draft,tab=0,filter=0,undo,timer,last=''
+function fresh(){let n=new Date();return {date:new Date(n-n.getTimezoneOffset()*60000).toISOString().slice(0,10),sky:0,rain:0,notes:'',lines:{}}}
+function loadDraft(d){c.clearDraft();for(let [i,a] of Object.entries(d.lines)){c.selectLine(+i,1);a.forEach((x,f)=>c.setValue(+i,f,Math.round(x*100)))}}
+function restore(state){c.resetLedger();reports=state.reports;reports.forEach(r=>{loadDraft(r);if(c.submit(dateNum(r.date)))throw Error('Invalid report');c.readAlert(reports.indexOf(r),3^r.mask)});draft=state.draft;loadDraft(draft)}
+function save(){try{localStorage.setItem(key,JSON.stringify({reports,draft}))}catch{$('.project .pill').textContent='SESSION ONLY'}}
+function theme(){let d=document.body.classList.toggle('dark');$('#theme').textContent=d?'Light mode':'Dark mode';try{localStorage.setItem(key+'theme',d?'1':'0')}catch{}}
+function reset(seed){undo=JSON.stringify({reports,draft});restore({reports:seed?structuredClone(samples):[],draft:fresh()});save();go(0);$('.toast').innerHTML=(seed?'Sample data restored':'Reports cleared')+' <button onclick="revert()">Undo</button>';clearTimeout(timer);timer=setTimeout(()=>$('.toast').innerHTML='',8000)}
+function revert(){restore(JSON.parse(undo));save();go(0)}
+function nav(){$('nav').innerHTML=tabs.map((t,i)=>'<button class="'+(i===tab?'active':'')+'" onclick="go('+i+')">'+icon(i)+t+(i===3&&c.alertCount()?' <span class=badge>'+c.alertCount()+'</span>':'')+'</button>').join('')}
+function go(i){tab=i;filter=0;last='';$('.toast').innerHTML='';nav();[form,dashboard,historyView,alerts][i]();window.scrollTo(0,0)}
+function head(k,title,sub,tip=''){return '<div class="row intro"><div><small>'+k+'</small><h1>'+title+'</h1><p>'+sub+'</p></div>'+(tip?'<div class=live>'+tip+'</div>':'')+'</div>'}
+function section(n,t,s){return '<div class=flex><div class=num>0'+n+'</div><div><h2>'+t+'</h2><div class=hint>'+s+'</div></div></div>'}
+function stats(arr){return '<div class=stats>'+arr.map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('')+'</div>'}
+function metric(r,i=-1){return Array.from({length:10},(_,m)=>c.metric(r,i,m))}
+function gain(x){return '<span class="'+(x<0?'loss':'good')+'">'+cash(x)+(x<0?' · Loss':'')+'</span>'}
+function row(a,b){return '<div class=row><b>'+a+'</b><b>'+b+'</b></div>'}
+function counter(i,f,label,hint,unit){
+ let id='n'+i+'_'+f,v=i<0?draft.rain:draft.lines[i][f],step=i<0?.1:f>1?.5:1
+ return `<div><label class=row for="${id}">${label}<span class=hint>${hint}</span></label><div class=counter><button aria-label="Decrease ${label}" onclick="stepById('${id}',-${step})">−</button><div><input id="${id}" type=number min=0 max=999999.99 step=.01 inputmode=decimal placeholder=0 value="${v||''}" oninput="change(this,${i},${f})"><span>${unit}</span></div><button aria-label="Increase ${label}" onclick="stepById('${id}',${step})">+</button></div></div>`
+}
+function stepById(id,d){let e=$('#'+id);e.value=Math.max(0,Math.min(999999.99,(+e.value||0)+d)).toFixed(2)*1;e.oninput()}
+function change(e,i,f){let v=Number(e.value);if(!e.validity.valid){preview();return}
+ if(i<0)draft.rain=v;else{draft.lines[i][f]=v;c.setValue(i,f,Math.round(v*100))}save();preview()}
+function bidLabel(i){return 'Bid '+c.contract(i).toLocaleString('en-US')+' '+units[i]+' · '+cash(c.unitRate(i,0))+'/'+units[i]}
+function form(){
+ main.innerHTML=head('Supervisor','Daily Report','Log work installed today. Job costs calculate as you enter quantities and hours.','<span class=good>◉</span> &nbsp; Cost preview is live')+`
+ <div class=layout><div><div class=card>${section(1,'Daily info','Date, weather, rain and notes.')}
+ <div class="grid space"><div><label for=date>Report date</label><input id=date type=date min="1900-01-01" max="9999-12-31" oninput="draft.date=this.value;save();preview()"></div>${counter(-1,0,'Rain','Total for the day','IN')}</div>
+ <div class="label space">Weather</div><div class=four>${weather.map((t,i)=>`<button class="sky ${i===draft.sky?'chosen':''}" onclick="choose(${i})">${icon(i+4)}${t}</button>`).join('')}</div>
+ <label class=space for=notes>Notes &nbsp; <span class=hint>optional</span></label><textarea id=notes maxlength=4000 placeholder="Delays, inspections, site conditions…" oninput="draft.notes=this.value;save()"></textarea></div>
+ ${section(2,'Pay items worked','Tap each pay item you worked on. Tap again to jump to its entry.')}
+ <div class="grid space">${names.map((name,i)=>`<button class="tile ${draft.lines[i]?'picked':''}" onclick="add(${i})"><b>${draft.lines[i]?'✓':'+'}</b>${name}<p>${bidLabel(i)}</p><small>${draft.lines[i]?'On this report':'Add to report'}</small></button>`).join('')}</div>
+ <div class=space>${Object.keys(draft.lines).map((i,j)=>entry(+i,j)).join('')||'<div class=card><h3>No pay items added yet</h3><p>Select an item above to enter production and costs.</p></div>'}</div></div><aside></aside></div>`
+ $('#date').value=draft.date;$('#notes').value=draft.notes;preview()
+}
+function choose(i){draft.sky=i;document.querySelectorAll('.sky').forEach((e,j)=>e.classList.toggle('chosen',i===j));save()}
+function add(i){if(!draft.lines[i]){draft.lines[i]=Array(8).fill(0);c.selectLine(i,1);save();form()}$('#line'+i).scrollIntoView({behavior:'smooth'})}
+function removeLine(i){delete draft.lines[i];c.selectLine(i,0);save();form()}
+function entry(i,j){
+ let field=f=>counter(i,f,f>3?f%2?'Idle hours':'Run hours':fields[f],f===0?'':f===1?'Sample '+cash(c.unitRate(i,f))+'/'+units[i]:f<4?cash(c.unitRate(i,f))+'/hr':'',f<2?units[i]:'HR')
+ let pair=f=>'<div class="grid space">'+field(f)+field(f+1)+'</div>'
+ return `<article id=line${i} class=card><div class=row><div><small>Pay item 0${j+1}</small><h2>${names[i]}</h2><p>${bidLabel(i)}</p></div><button class=loss onclick="removeLine(${i})">Remove</button></div>
+ <hr><small>Quantities</small>${pair(0)}<hr><small>Labor · Sample</small>${pair(2)}<hr><small>Equipment · Sample</small>
+ <div class="row space"><b>Excavator</b><span class=hint>$80/run hr · $60/idle hr</span></div>${pair(4)}
+ <div class="row space"><b>Dozer</b><span class=hint>$70/run hr · $50/idle hr</span></div>${pair(6)}<hr><div id=result${i}></div></article>`
+}
+function preview(){
+ let a=metric(-1),ids=Object.keys(draft.lines),e=c.validate(dateNum(draft.date)),msg=['','Choose a date.','Report limit reached.','A report already exists for this date.','Add at least one pay item.'][e]||''
+ if(e>=10)msg=(e>=20?'Enter a whole quantity for ':'Enter installed qty for ')+names[e%10]+'.'
+ if($('input:invalid'))msg='Check date and numbers. Use positive values or zero with up to two decimals.'
+ ids.forEach(i=>{let m=metric(-1,+i);$('#result'+i).innerHTML=stats([['Earned value',cash(m[1])],['Actual cost',cash(m[5])],['Margin',gain(m[6])+' ('+pct(m[7])+')']])})
+ $('aside').innerHTML=`<small>This report</small><p class=space>Projected margin</p><h1 style="color:${a[6]<0?'#ff978b':'#75e4ad'}">${cash(a[6])}</h1><p>${pct(a[7])} margin · ${ids.length} pay item${ids.length===1?'':'s'}</p><hr>${row('Earned value',cash(a[1]))}${row('Actual cost',cash(a[5]))}<div class=tiny>${row('Labor',cash(a[2]))}${row('Equipment',cash(a[3]))}${row('Material',cash(a[4]))}</div><button class="gold space" onclick="send()" ${msg?'disabled':''}>Submit daily report &nbsp; →</button>${msg?'<div class=notice>'+msg+'</div>':''}<p class=space>Creates in-app alerts for the Project Manager and Field Manager. No approval step.</p>`
+}
+function send(){if($('input:invalid')||c.submit(dateNum(draft.date)))return;draft.mask=3;draft.time=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});reports.push(draft);let d=draft.date;draft=fresh();save();go(3);last=d;alerts()}
+function dashboard(){
+ let a=metric(-2),ms=names.map((n,i)=>metric(-2,i)),loss=names.filter((n,i)=>ms[i][6]<0)
+ function cells(m){return [pct(m[8]),cash(m[1]),cash(m[5]),gain(m[6]),pct(m[7])].map(s=>'<td>'+s+'</td>').join('')}
+ function sums(bid){return ['LF','EACH'].map(u=>names.reduce((s,n,i)=>s+(units[i]===u?(bid?c.contract(i):ms[i][0]):0),0).toLocaleString('en-US')+' '+u).join('<br>')}
+ main.innerHTML=head('Project Manager','Job Cost Dashboard','Bid against actual cost for every pay item, updated from submitted daily reports.',reports.length+' reports on file')+
+ (!reports.length?'<div class=card>No daily reports yet.<button onclick="go(0)">Open Daily Report</button></div>':'')+
+ (reports.some(r=>r.sample)?'<div class=notice><b>Demo data</b> &nbsp; Includes two sample reports.</div>':'')+
+ (loss.length?'<div class="card loss"><b>Running at a loss</b> &nbsp; '+loss.join(' · ')+'</div>':'')+`
+ <div class="four metrics">${[['Bid value',cash(a[9])],['Earned value',cash(a[1])],['Actual cost',cash(a[5])],['Project margin',gain(a[6])]].map(x=>'<div class=card>'+stats([x])+'</div>').join('')}</div>
+ <div class=card>${row('Overall project completion',pct(a[8]))}<progress value="${a[8]}" max=100></progress><p>Weighted by bid value. Project margin is ${pct(a[7])} of earned value.</p></div>
+ <div class=card><h2>Cost by pay item</h2><p>Actual cost includes labor, equipment and materials.</p><div class=scroll><table><thead><tr>${['Pay item','Bid qty','Installed qty','% complete','Earned value','Actual cost','Margin','Margin %'].map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>
+ ${ms.map((m,i)=>`<tr class="${m[6]<0?'loss':''}"><td><b>${names[i]}</b><div class=hint>${bidLabel(i)}</div></td><td>${c.contract(i)} ${units[i]}</td><td>${m[0]} ${units[i]}</td>${cells(m)}</tr>`).join('')}
+ <tr><td><b>Project total</b></td><td>${sums(true)}</td><td>${sums(false)}</td>${cells(a)}</tr></tbody></table></div></div>`
+}
+function totals(j){let a=metric(j);return stats([['Labor',cash(a[2])],['Equipment',cash(a[3])],['Material',cash(a[4])],['Earned value',cash(a[1])],['Actual cost',cash(a[5])],['Margin',gain(a[6])+' · '+pct(a[7])]])}
+function historyView(){
+ main.innerHTML=head('Report history','Submitted Reports','Open any daily report to see its cost breakdown, line by line.')+(reports.map((r,j)=>`<div class=card><div class=row><div><small>${r.sample?'Sample':'Daily report'} · ${weather[r.sky]}</small><h2>${fmt(r.date)}</h2><p>${Object.keys(r.lines).map(i=>names[i]).join(' · ')}</p></div><button class=gold onclick="detail(${j})">Open report →</button></div><hr>${totals(j)}</div>`).reverse().join('')||'<div class=card>No reports yet<button onclick="go(0)">Open Daily Report</button></div>')
+}
+function detail(j){
+ let r=reports[j];main.innerHTML=`<button onclick="go(${tab})">← ${tabs[tab]}</button><div class=space></div>`+head('Daily report · Cost breakdown',fmt(r.date),weather[r.sky]+' · '+Number(r.rain)+' in rain · Submitted '+esc(r.time))+
+ `<article class=card><small>Notes</small><p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.notes)||'No notes'}</p><hr>${totals(j)}</article>`+
+ Object.keys(r.lines).map(i=>{let m=metric(j,+i);return `<div class=card><h2>${names[i]}</h2><p>${bidLabel(+i)}</p><hr>${fields.map((t,f)=>row(t+' · '+c.value(j,+i,f)/100+' '+(f<2?units[i]:'hr')+' × '+cash(c.unitRate(+i,f)),cash(c.component(j,+i,f)))).join('')}<hr>${stats([['Earned value',cash(m[1])],['Actual cost',cash(m[5])],['Margin',gain(m[6])]])}</div>`}).join('')
+ window.scrollTo(0,0)
+}
+const roles=['All','Project Manager','Field Manager']
+function mark(j,b){c.readAlert(j,b);reports[j].mask=c.unread(j);save();nav()}
+function alerts(){
+ let list=[]
+ reports.forEach((r,j)=>{if(!r.sample)for(let b of [1,2])if(!filter||b===filter)list.unshift(`<div class=card><small>To · ${roles[b]} &nbsp; ${r.mask&b?'● New':'✓ Read'}</small><h2>Daily report submitted for Summerland Farms - Phase 1</h2><p>${fmt(r.date)} · ${Object.keys(r.lines).length} pay items</p><div class="flex tools space"><button class=gold onclick="mark(${j},${b});detail(${j})">Open report →</button><button onclick="mark(${j},${b});go(1)">Job Cost Dashboard</button>${r.mask&b?`<button onclick="mark(${j},${b});alerts()">Mark read</button>`:''}</div></div>`)})
+ main.innerHTML=head('Notifications','Alerts','In-app alerts for the Project Manager and Field Manager. No approval step.',c.alertCount()+' unread')+(last?'<div class=notice>✓ Daily report submitted · '+fmt(last)+'</div>':'')+
+ '<div class="flex tools">'+roles.map((t,i)=>`<button class="${filter===i?'active':''}" onclick="filter=${i};alerts()">${t} (${reports.filter(r=>!r.sample).length*(i?1:2)})</button>`).join('')+'<button onclick="reports.forEach((r,j)=>mark(j,3));alerts()">Mark all read</button></div><div class=space></div>'+(list.join('')||'<div class=card>No alerts yet.<button onclick="go(0)">Open Daily Report</button></div>')
+}
+WebAssembly.instantiate(Uint8Array.from(atob('WASM_DATA'),x=>x.charCodeAt(0))).then(({instance})=>{
+ c=instance.exports;let state
+ try{state=JSON.parse(localStorage.getItem(key));if(localStorage.getItem(key+'theme')==='1')theme()}catch{}
+ restore(state||{reports:structuredClone(samples),draft:fresh()});go(0)
+}).catch(err=>{main.textContent='Unable to initialize SiteLedger. Open this file in a modern browser. '+err})
+</script></html>
